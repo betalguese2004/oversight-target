@@ -155,3 +155,16 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary workspace
+.worktrees/
+sandbox/
+
+# Database
+*.sqlite
+*.sqlite-*
+*.db
